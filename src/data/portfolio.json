@@ -1,0 +1,152 @@
+{
+    "personalInfo": {
+        "name": "T Shahid Afridi",
+        "title": "Full Stack Developer",
+        "tagline": "Building scalable backend systems and modern web apps with Spring Boot, React, and Cloud technologies.",
+        "bio": "I’m a Full Stack Developer and Computer Science (IoT) student passionate about building reliable, scalable, and user-friendly web applications. I specialize in backend development with Spring Boot and enjoy designing clean frontend experiences using React and Tailwind.\n\nI love solving real-world problems through code, strengthening my DSA skills daily, and exploring cloud + IoT systems to build production-ready solutions. My goal is to grow into an engineer who designs systems that serve thousands of users efficiently.",
+        "contact": {
+            "email": "shahid1692k5@gmail.com",
+            "phone": "+91 9962635207",
+            "location": "Coimbatore",
+            "linkedin": "https://www.linkedin.com/in/shahid-afridi-13b78527b",
+            "github": "https://github.com/shahidafridi044",
+            "leetcode": "https://leetcode.com/u/shahid_afridi_t/"
+        },
+        "leetCodeStats": {
+            "username": "shahid_afridi_t",
+            "totalSolved": 175,
+            "easy": 61,
+            "medium": 93,
+            "hard": 21,
+            "ranking": "842,877",
+            "totalQuestions": 3832
+        }
+    },
+    "skills": [
+        {
+            "category": "Languages",
+            "items": [
+                "Java"
+            ]
+        },
+        {
+            "category": "Frontend",
+            "items": [
+                "React.js",
+                "Tailwind CSS"
+            ]
+        },
+        {
+            "category": "Backend",
+            "items": [
+                "Spring Boot",
+                "Node.js"
+            ]
+        },
+        {
+            "category": "Database",
+            "items": [
+                "MySQL"
+            ]
+        },
+        {
+            "category": "Cloud / DevOps",
+            "items": [
+                "AWS (EC2 deployment)",
+                "Docker"
+            ]
+        },
+        {
+            "category": "Tools",
+            "items": [
+                "Git",
+                "Maven",
+                "Postman",
+                "IntelliJ IDEA",
+                "VS Code"
+            ]
+        },
+        {
+            "category": "Currently Learning",
+            "items": [
+                "Data Structures & Algorithms",
+                "IoT projects"
+            ]
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "title": "Loanify – Loan Management System",
+            "summary": "Full-stack web application to digitally manage loan applications, approvals, and repayment.",
+            "problem": "Manual loan tracking is slow, error-prone, and difficult to manage for small financial institutions.",
+            "solution": "Built a full-stack web application to digitally manage loan applications, approvals, and repayment tracking.",
+            "techStack": [
+                "Spring Boot",
+                "React",
+                "MySQL",
+                "JWT Authentication",
+                "AWS EC2"
+            ],
+            "features": [
+                "User registration & login",
+                "Role-based authentication (Admin/User)",
+                "Apply for loans",
+                "Admin approval/rejection",
+                "EMI calculation",
+                "Loan status tracking",
+                "Secure REST APIs",
+                "Cloud deployment"
+            ],
+            "role": "Designed and developed the entire system (frontend + backend + database + deployment)",
+            "outcome": "Improved tracking accuracy and automated manual processes, reducing time and errors.",
+            "links": {
+                "github": "",
+                "live": ""
+            }
+        }
+    ],
+    "education": [
+        {
+            "degree": "B.E – Computer Science & Engineering (IoT Specialization)",
+            "institution": "Sri Krishna College of Technology",
+            "year": "3rd Year",
+            "score": "CGPA: 7.2"
+        }
+    ],
+    "internship": [
+        {
+            "role": "Full Stack Developer Intern",
+            "company": "Cap Digisoft Solutions",
+            "duration": "1 month",
+            "description": [
+                "Built and improved real-world web app features",
+                "Worked on backend APIs",
+                "Fixed bugs and optimized database queries",
+                "Gained hands-on industry development experience"
+            ]
+        }
+    ],
+    "about": {
+        "text": [
+            "I enjoy building complete applications from idea → design → backend → deployment.",
+            "I’m someone who constantly learns and improves — whether it’s solving DSA problems, experimenting with cloud deployments, or building IoT-based solutions.",
+            "Outside coding, I like exploring new technologies, improving productivity systems, and working on personal side projects."
+        ]
+    },
+    "goals": [
+        "Become a strong backend/system design engineer",
+        "Master DSA and problem solving",
+        "Build scalable cloud-based applications",
+        "Work in top tech companies (Google-level engineering standards)",
+        "Develop impactful IoT + software integrated products"
+    ],
+    "whyHireMe": [
+        "Strong backend foundation with Spring Boot",
+        "Full-stack capability (frontend + backend + DB + deployment)",
+        "Real project experience (not just tutorials)",
+        "Fast learner and consistent problem solver",
+        "Hands-on with cloud and DevOps basics",
+        "Self-driven and adaptable"
+    ]
+}
